@@ -2,6 +2,7 @@ Agenda of the W3C WoT CG internal meetings. This page will be updated for all up
 
 ## Internal Meeting - 02 October 2023
 
+- TPAC Feedback and Summary
 - Meeting Organization: Agendas, Structure of the Calls
 - CG Website Structure and Tutorial Webpage
   - We can go for Netlify but it would be simpler to keep everything within GitHub. We can have an empty branch where the deployment happens. An example can be seen at https://github.com/vaimee/desmo/tree/docusaurus, which is what is mentioned in the Docusaurus guide at https://docusaurus.io/docs/deployment#deploying-to-github-pages. Netlify can be still used for build previews.
