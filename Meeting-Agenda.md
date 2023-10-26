@@ -1,5 +1,10 @@
 Agenda of the W3C WoT CG internal meetings. This page will be updated for all upcoming internal meetings. After the meeting, the agenda will be copied to the CG Calendar, so that a new agenda can be created.
 
+## Internal Meeting - 07 November 2023
+
+- Finalizing: https://github.com/w3c/wot-cg/pull/93
+- Home Assistant Focus Group Organization
+
 ## Internal Meeting - 02 October 2023
 
 - TPAC Feedback and Summary
