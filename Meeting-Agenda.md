@@ -12,6 +12,7 @@ Agenda of the W3C WoT CG internal meetings. This page will be updated for all up
     - Mention that there can be demo software? We already have a tutorial with some super small code
     - TODO: How do we differentiate things we do ourselves and things we collaborate with WG?
 - Home Assistant Focus Group Organization
+  - The work is happening at https://github.com/joshco/wot-cg/tree/main/FocusGroups/HomeAssistant . This readme will be reorganized to showcase different implementations and we will ask from interested parties a small md document on why they are interested.
 
 ## Internal Meeting - 02 October 2023
 
