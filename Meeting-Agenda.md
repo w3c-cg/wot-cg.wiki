@@ -3,6 +3,14 @@ Agenda of the W3C WoT CG internal meetings. This page will be updated for all up
 ## Internal Meeting - 07 November 2023
 
 - Finalizing: https://github.com/w3c/wot-cg/pull/93
+  - Our Charter: https://www.w3.org/community/wot/charter/
+  - Charter Review Process: https://github.com/w3c/charter-drafts/pull/392
+  - Possible Changes to Charter:
+    - Mention Discord, YouTube etc., and make those more specific
+    - Mention Tutorial in a more specific way
+    - Explain the non-normative reports that we intend to write, still staying flexible
+    - Mention that there can be demo software? We already have a tutorial with some super small code
+    - TODO: How do we differentiate things we do ourselves and things we collaborate with WG?
 - Home Assistant Focus Group Organization
 
 ## Internal Meeting - 02 October 2023
