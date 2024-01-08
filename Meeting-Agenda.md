@@ -1,5 +1,19 @@
 Agenda of the W3C WoT CG internal meetings. This page will be updated for all upcoming internal meetings. After the meeting, the agenda will be copied to the CG Calendar, so that a new agenda can be created.
 
+## Internal Meeting - 08 January 2024
+
+- Happy New Year!
+- Tutorial Review is ongoing: https://lists.w3.org/Archives/Public/public-web-of-things/2023Dec/0009.html
+- Home Assistant Focus Group Organization
+  - The work is happening at https://github.com/joshco/wot-cg/tree/main/FocusGroups/HomeAssistant
+  - An email is sent to invite interested parties to the call
+  - Discussion on scheduling a call for the topic. Beginning of January was the previous decision.
+- Finalizing: https://github.com/w3c/wot-cg/pull/93
+  - Our Charter: https://www.w3.org/community/wot/charter/
+  - Previous Charter Review Process: https://github.com/w3c/charter-drafts/pull/392
+  - Possible Changes to the Charter should be documented
+  - Draft at WoT WG/IG: https://github.com/w3c/wot-charter-drafts/blob/main/relationship.md
+
 ## Internal Meeting - 04 December 2023
 
 - Home Assistant Focus Group Organization
