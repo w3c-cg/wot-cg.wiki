@@ -1,4 +1,4 @@
-Agenda of the W3C WoT CG internal meetings. This page will be updated for all upcoming internal meetings. After the meeting, the agenda will be copied to the CG Calendar, so that a new agenda can be created.
+Agenda of the W3C WoT CG monthly calls. This page will be updated for all [upcoming monthly call meetings](https://www.w3.org/groups/cg/wot/calendar/) (search for WoT CG Monthly Call). 
 
 ## Internal Meeting - 08 January 2024
 
