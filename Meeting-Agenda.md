@@ -6,6 +6,7 @@ Agenda of the W3C WoT CG monthly calls. This page will be updated for all [upcom
 - WoT Adopters Activity
   - Collecting
   - A small website (or a beautiful readme) for CG
+  - Or doing similar to https://landscape.json-schema.org/
 - WoT Week Information
 - Home Assistant Focus Group Organization: Any news?
 - WoT WG/IG Collaboration
