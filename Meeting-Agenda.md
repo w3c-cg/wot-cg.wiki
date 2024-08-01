@@ -1,5 +1,19 @@
 Agenda of the W3C WoT CG monthly calls. This page will be updated for all [upcoming monthly call meetings](https://www.w3.org/groups/cg/wot/calendar/) (search for WoT CG Monthly Call). 
 
+## Monthly Meeting - 06 August 2024
+
+- Tutorial First Phase is published
+- WoT Adopters Activity
+  - Collecting
+  - A small website (or a beautiful readme) for CG
+- WoT Week Information
+- Home Assistant Focus Group Organization: Any news?
+- WoT WG/IG Collaboration
+  - Finalizing: https://github.com/w3c/wot-cg/pull/93
+  - Our Charter: https://www.w3.org/community/wot/charter/
+  - Previous Charter Review Process: https://github.com/w3c/charter-drafts/pull/392
+  - Draft at WoT WG/IG: https://github.com/w3c/wot-charter-drafts/blob/main/relationship.md
+
 ## Internal Meeting - 08 January 2024
 
 - Happy New Year!
