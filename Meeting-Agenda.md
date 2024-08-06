@@ -2,6 +2,7 @@ Agenda of the W3C WoT CG monthly calls. This page will be updated for all [upcom
 
 ## Monthly Meeting - 06 August 2024
 
+- Next Meetup: https://www.w3.org/events/meetings/b74f11e7-93d6-4b15-b998-6e55054a6f61/
 - Tutorial First Phase is published
 - WoT Adopters Activity
   - Collecting
