@@ -6,6 +6,7 @@ Agenda of the W3C WoT CG monthly calls. This page will be updated for all [upcom
 - WoT Resources: Discussion from Discord on collecting all WoT papers
 - WoT Week Organization
 - WoT Adopters: A first draft
+- Home Assistant
 - Discussion
 
 ## Monthly Meeting - 01 October 2024
