@@ -3,6 +3,7 @@ Agenda of the W3C WoT CG monthly calls. This page will be updated for all [upcom
 ## Monthly Meeting - 05 November 2024
 
 - Meetup Planning: Any inputs?
+  - @Jaller94: Will talk with @hidetak for the firestore binding and his WoT work
 - WoT Resources: Discussion from Discord on collecting all WoT papers
 - WoT Week Organization
 - WoT Adopters: A first draft
