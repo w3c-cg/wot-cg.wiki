@@ -5,9 +5,12 @@ Agenda of the W3C WoT CG monthly calls. This page will be updated for all [upcom
 - Meetup Planning: Any inputs?
   - @Jaller94: Will talk with @hidetak for the firestore binding and his WoT work
 - WoT Resources: Discussion from Discord on collecting all WoT papers
-- WoT Week Organization
+  - An MD file on this repo. It can be linked from the W3.org/wot. Its integration to the CG website with github pages is possible but needs alignment with the WoT IG on its relationship to the w3.org/wot
 - WoT Adopters: A first draft
 - Home Assistant
+  - Some work in TU Wien
+  - Writing integrations is difficult for non Python devs
+- WoT Week Organization
 - Discussion
 
 ## Monthly Meeting - 01 October 2024
