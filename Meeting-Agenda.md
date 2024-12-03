@@ -1,5 +1,14 @@
 Agenda of the W3C WoT CG monthly calls. This page will be updated for all [upcoming monthly call meetings](https://www.w3.org/groups/cg/wot/calendar/) (search for WoT CG Monthly Call). 
 
+
+## Monthly Meeting - 03 December 2024
+
+- Meetup Planning: Any inputs?
+- WoT Week Feedback
+- WoT Resources: Discussion from Discord on collecting all WoT papers
+  - An MD file on this repo. It can be linked from the W3.org/wot. Its integration to the CG website with github pages is possible but needs alignment with the WoT IG on its relationship to the w3.org/wot
+- Discussion
+
 ## Monthly Meeting - 05 November 2024
 
 - Meetup Planning: Any inputs?
