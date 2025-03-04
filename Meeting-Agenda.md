@@ -1,5 +1,12 @@
 Agenda of the W3C WoT CG monthly calls. This page will be updated for all [upcoming monthly call meetings](https://www.w3.org/groups/cg/wot/calendar/) (search for WoT CG Monthly Call). 
 
+## Monthly Meeting - 04 March 2025
+
+- Meetup Planning: Any inputs, anyone willing to present something?
+- "What is WoT?" Tutorial Updates
+- WebThing Protocol Activity on Discord: Anything to do as WoT CG?
+- Discussion
+
 ## Monthly Meeting - 07 January 2025
 
 - Happy New Year!
