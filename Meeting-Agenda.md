@@ -3,6 +3,7 @@ Agenda of the W3C WoT CG monthly calls. This page will be updated for all [upcom
 ## Monthly Meeting - 01 April 2025
 
 - Meetup Planning: Any inputs, anyone willing to present something?
+  - https://github.com/w3c/wot-cg/discussions/13
 - "What is WoT?" Tutorial Updates
 - WoT Adoption Discussion from last meeting
   - https://github.com/w3c/wot-cg/discussions/186
