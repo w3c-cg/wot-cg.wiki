@@ -1,5 +1,18 @@
 Agenda of the W3C WoT CG monthly calls. This page will be updated for all [upcoming monthly call meetings](https://www.w3.org/groups/cg/wot/calendar/) (search for WoT CG Monthly Call). 
 
+## Monthly Meeting - 05 August 2025
+
+- W3C TPAC in Kobe, Japan
+- Meetup Planning: 
+  - Any inputs, anyone willing to present something?
+  - Some new ideas are available at https://github.com/w3c/wot-cg/discussions/13
+- "What is WoT?" Tutorial Updates: Two more videos published
+- WoT Adoption Discussion from last meeting
+  - https://github.com/w3c/wot-cg/discussions/186
+  - https://github.com/w3c/wot-cg/discussions/185
+  - https://github.com/w3c/wot-cg/discussions/184
+- Open Discussion
+
 ## Monthly Meeting - 03 June 2025
 
 - W3C TPAC in Kobe, Japan
