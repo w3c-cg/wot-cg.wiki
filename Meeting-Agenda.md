@@ -3,6 +3,7 @@ Agenda of the W3C WoT CG monthly calls. This page will be updated for all [upcom
 ## Monthly Meeting - 07 October 2025
 
 - W3C TPAC in Kobe, Japan: Plugfest, CG Session on Friday
+  - WoT CG Update: https://github.com/w3c/wot-cg/issues/221#issuecomment-3374739858
 - Meetup Planning: 
   - Any inputs, anyone willing to present something?
   - Some new ideas are available at https://github.com/w3c/wot-cg/discussions/13
