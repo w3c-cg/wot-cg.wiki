@@ -1,5 +1,18 @@
 Agenda of the W3C WoT CG monthly calls. This page will be updated for all [upcoming monthly call meetings](https://www.w3.org/groups/cg/wot/calendar/) (search for WoT CG Monthly Call). 
 
+## Monthly Meeting - 02 December 2025
+
+- News:
+  - WoT CG Update: https://www.w3.org/2025/11/TPAC/demo-wot-cg-update.html
+  - "What is WoT?" Tutorial Updates: One video in final review: https://github.com/w3c/wot-cg/pull/228 . Feel free to review it.
+- Meetup Planning: 
+  - Any inputs, anyone willing to present something?
+  - Some new ideas are available at https://github.com/w3c/wot-cg/discussions/13
+- Liaison/Collaboration with the WoT WG: 
+  - PR: https://github.com/w3c/wot-cg/pull/227
+  - CG Charter: https://www.w3.org/community/wot/charter/
+- Open Discussion
+
 ## Monthly Meeting - 07 October 2025
 
 - W3C TPAC in Kobe, Japan: Plugfest, CG Session on Friday
