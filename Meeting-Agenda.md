@@ -1,5 +1,19 @@
 Agenda of the W3C WoT CG monthly calls. This page will be updated for all [upcoming monthly call meetings](https://www.w3.org/groups/cg/wot/calendar/) (search for WoT CG Monthly Call). 
 
+## Monthly Meeting - 03 February 2026
+
+- Website for the CG:
+  - Showing the initial design idea
+  - Getting feedback (design, goal, improvements, anything)
+  - https://github.com/w3c/wot-cg/issues/231
+- Liaison/Collaboration with the WoT WG: 
+  - PR: https://github.com/w3c/wot-cg/pull/227
+  - CG Charter: https://www.w3.org/community/wot/charter/
+- Meetup Planning: 
+  - Any inputs, anyone willing to present something?
+  - Some new ideas are available at https://github.com/w3c/wot-cg/discussions/13
+- Open Discussion
+
 ## Monthly Meeting - 02 December 2025
 
 - News:
